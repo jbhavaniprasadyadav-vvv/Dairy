@@ -1,0 +1,89 @@
+.logo1{
+    height: 100px;
+    width: 100px;
+    margin-left: 25px;
+}
+.nav-links{
+    margin-left: 20px;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+nav{
+    margin-top: -70px;
+    margin-left: 650px;
+    
+}
+.logo2{
+    height: 400px;
+    width: 1000px;
+    margin-left: 50px;
+    margin-top: 80px;
+}
+.heading{
+    margin-left: 40px;
+    margin-top: 50px;
+}
+.jupally{
+    height: 250px;
+    width: 200px;
+    margin-left: 40px;
+}
+.jup-text{
+    font-size: 25px;
+    margin-left: 25%;
+    margin-top: -20%;
+    margin-right: 5%;
+}
+
+.Awards{
+    height: 250px;
+    width: 300px;
+    margin-left: 50px;
+}
+.a1{
+    font-size: 50px;
+    margin-left: 150px;
+}
+.a2{
+    font-size: 30px;
+    margin-left: 250px;
+}
+.a3{
+    font-size: 30px;
+    margin-left: 270px;
+}
+.proj-img{
+    height: 200px;
+    width: 250px;
+}
+.proj-text{
+    font-size: 25px;
+    margin-left: 30%;
+    margin-top: -18%;
+    margin-right: 2%;
+}
+.proj-heading{
+    margin-left: 0px;
+    margin-top: 5%;
+}
+.proj-p2{
+    margin-right: 55%;
+    margin-left: 30px;
+    font-size: 20px;
+}
+.build{
+    height: 250px;
+    margin-left: 50%;
+    margin-top: -15%;
+}
+h3{
+    margin-left: 65%;
+}
+
+
+
+
+
+
+
